@@ -78,11 +78,11 @@
 }
 
 :root {
-  --radius: 20px;
+  --radius: 18px;
   --radius-button: 16px;
   --radius-input: 16px;
-  --radius-card: 24px;
-  --radius-dialog: 28px;
+  --radius-card: 18px;
+  --radius-dialog: 24px;
   --radius-pill: 999px;
 
   --space-1: 8px;
@@ -97,22 +97,22 @@
   --space-10: 120px;
   --space-11: 128px;
 
-  /* Base palette */
-  --background: #FCFCFD;
-  --surface: #FFFFFF;
-  --surface-2: #F8FAFC;
-  --surface-3: #F3F4F6;
-  --foreground: #111827;
-  --ink: #111827;
-  --muted-ink: #374151;
-  --subtle: #6B7280;
-  --line: #E5E7EB;
-  --divider: #EEF2F7;
-  --hover: #F8FAFC;
-  --brand: #2563EB;
-  --brand-hover: #1D4ED8;
-  --brand-soft: rgba(37, 99, 235, 0.08);
-  --accent-indigo: #4F46E5;
+  /* Base palette - soft, human-centered */
+  --background: #EBF2FA; /* Main background */
+  --surface: #FFFFFF; /* Card background */
+  --surface-2: #F4F8FC; /* Secondary background / alternate sections */
+  --surface-3: #F8FBFE; /* Section background */
+  --foreground: #1E293B; /* Primary text */
+  --ink: #1E293B;
+  --muted-ink: #94A3B8; /* Muted text */
+  --subtle: #64748B; /* Secondary text */
+  --line: #E2E8F0; /* Divider */
+  --divider: #E2E8F0;
+  --hover: #F4F8FC;
+  --brand: #5B7CFA; /* Primary accent */
+  --brand-hover: #4770EA;
+  --brand-soft: #DCE8FF; /* Light accent */
+  --accent-indigo: #5B7CFA;
   --highlight: #06B6D4;
   --success: #16A34A;
   --warning: #F59E0B;
@@ -121,31 +121,32 @@
 
   /* Shadcn compatibility */
   --card: #FFFFFF;
-  --card-foreground: #111827;
+  --card-foreground: #1E293B;
   --popover: #FFFFFF;
-  --popover-foreground: #111827;
-  --primary: #2563EB;
+  --popover-foreground: #1E293B;
+  --primary: #5B7CFA;
   --primary-foreground: #FFFFFF;
-  --secondary: #F8FAFC;
-  --secondary-foreground: #111827;
-  --muted: #F3F4F6;
-  --muted-foreground: #6B7280;
-  --accent: #F8FAFC;
-  --accent-foreground: #111827;
+  --secondary: #F4F8FC;
+  --secondary-foreground: #1E293B;
+  --muted: #F8FBFE;
+  --muted-foreground: #64748B;
+  --accent: #DCE8FF;
+  --accent-foreground: #1E293B;
   --destructive: #EF4444;
   --destructive-foreground: #FFFFFF;
-  --border: #E5E7EB;
-  --input: #EEF2F7;
-  --ring: #2563EB;
+  --border: #D9E5F2;
+  --input: #FFFFFF;
+  --ring: #5B7CFA;
 
   --glass-bg: rgba(255, 255, 255, 0.72);
   --glass-border: rgba(255, 255, 255, 0.45);
   --glass-blur: 20px;
 
-  --shadow-card: 0 2px 6px rgba(15, 23, 42, 0.04), 0 12px 30px rgba(15, 23, 42, 0.06);
-  --shadow-lift: 0 6px 18px rgba(15, 23, 42, 0.05), 0 24px 60px rgba(15, 23, 42, 0.08);
-  --shadow-hero: 0 24px 80px rgba(15, 23, 42, 0.10);
-  --shadow-button: 0 2px 8px rgba(37, 99, 235, 0.15);
+  /* Very soft card shadow and gentle lift */
+  --shadow-card: 0 4px 20px rgba(15, 23, 42, 0.05);
+  --shadow-lift: 0 6px 22px rgba(15, 23, 42, 0.06);
+  --shadow-hero: 0 24px 80px rgba(15, 23, 42, 0.08);
+  --shadow-button: 0 2px 8px rgba(91, 124, 250, 0.10);
 }
 
 .dark {
@@ -221,16 +222,26 @@
   }
 
   ::selection {
-    background: rgba(37, 99, 235, 0.18);
+    background: rgba(91, 124, 250, 0.12);
     color: inherit;
+  }
+
+  /* Card base — white card with generous padding, 18px radius, thin border and very soft shadow */
+  .card {
+    background: var(--card);
+    color: var(--card-foreground);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: calc(var(--space-2) + 8px);
   }
 }
 
 @utility focus-ring {
   &:focus-visible {
-    outline: 2px solid rgba(59, 130, 246, 0.75);
+    outline: 2px solid rgba(91, 124, 250, 0.75);
     outline-offset: 3px;
-    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.14);
+    box-shadow: 0 0 0 4px rgba(91, 124, 250, 0.14);
     border-radius: 8px;
   }
 }
