@@ -23,15 +23,15 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-2 mb-4">
             <Logo size={26} />
-            <span className="font-display font-bold text-ink">QRFlow</span>
+            <span className="font-display font-bold tracking-[-0.03em] text-ink">QRFlow</span>
           </div>
-          <p className="text-sm text-muted-ink leading-relaxed max-w-xs">
+          <p className="text-sm text-muted-ink leading-[1.6] max-w-xs">
             QR codes generated entirely in your browser — no uploads, no watermark, no limits.
           </p>
         </div>
 
         <div className="text-sm">
-          <h4 className="font-semibold text-ink mb-4 text-[13px] uppercase tracking-wider">
+          <h4 className="font-sans font-semibold text-ink mb-4 text-[13px] uppercase tracking-wider">
             Product
           </h4>
           <ul className="space-y-2.5 text-muted-ink">

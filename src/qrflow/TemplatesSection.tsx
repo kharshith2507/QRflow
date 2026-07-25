@@ -25,13 +25,13 @@ export function TemplatesSection() {
           className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14"
         >
           <div className="max-w-xl">
-            <span className="inline-block text-xs font-semibold uppercase tracking-wider text-brand mb-3">
+            <span className="inline-block font-display text-xs font-semibold uppercase tracking-wider text-brand mb-3">
               Templates
             </span>
-            <h2 className="font-display font-bold text-3xl md:text-[42px] tracking-[-0.02em] text-ink leading-[1.1]">
+            <h2 className="font-display font-bold text-3xl md:text-[40px] tracking-[-0.03em] text-ink leading-[1.15]">
               Start from a template.
             </h2>
-            <p className="mt-3 text-[17px] text-muted-ink leading-relaxed">
+            <p className="mt-3 text-[17px] text-muted-ink leading-[1.6]">
               Curated starting points for common use cases — fully editable.
             </p>
           </div>
@@ -64,8 +64,8 @@ export function TemplatesSection() {
                     </div>
                     <ArrowUpRight className="w-4 h-4 text-subtle group-hover:text-brand group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all duration-300" strokeWidth={1.75} />
                   </div>
-                  <h3 className="font-semibold text-ink tracking-tight">{t.name}</h3>
-                  <p className="text-[13px] text-muted-ink mt-1.5 leading-relaxed">{t.desc}</p>
+                  <h3 className="text-lg font-semibold text-ink tracking-[-0.03em] leading-[1.15]">{t.name}</h3>
+                  <p className="text-[13px] text-muted-ink mt-1.5 leading-[1.6]">{t.desc}</p>
                   <div className="mt-5 text-[11px] font-semibold uppercase tracking-wider text-subtle">
                     {t.type}
                   </div>

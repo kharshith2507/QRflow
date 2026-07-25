@@ -17,10 +17,10 @@ export function HowItWorks() {
           transition={{ duration: 0.4 }}
           className="text-center mb-16"
         >
-          <span className="inline-block text-xs font-semibold uppercase tracking-wider text-brand mb-3">
+          <span className="inline-block font-display text-xs font-semibold uppercase tracking-wider text-brand mb-3">
             How it works
           </span>
-          <h2 className="font-display font-bold text-3xl md:text-[42px] tracking-[-0.02em] text-ink">
+          <h2 className="font-display font-bold text-3xl md:text-[40px] tracking-[-0.03em] leading-[1.15] text-ink">
             Three steps. That's it.
           </h2>
         </motion.div>
@@ -35,11 +35,11 @@ export function HowItWorks() {
               transition={{ duration: 0.4, delay: i * 0.1, ease: "easeOut" }}
               className="bg-surface border border-line rounded-[20px] p-8 hover:-translate-y-1 hover:shadow-[var(--shadow-card)] transition-all duration-300"
             >
-              <div className="font-display font-bold text-4xl bg-gradient-to-br from-brand to-[#4F46E5] bg-clip-text text-transparent">
+              <div className="font-display font-bold text-4xl tracking-[-0.03em] bg-gradient-to-br from-brand to-accent-indigo bg-clip-text text-transparent">
                 {s.n}
               </div>
-              <h3 className="font-semibold text-ink text-lg mt-5 tracking-tight">{s.title}</h3>
-              <p className="text-[15px] text-muted-ink mt-2 leading-relaxed">{s.desc}</p>
+              <h3 className="font-semibold text-ink text-lg mt-5 tracking-[-0.03em] leading-[1.15]">{s.title}</h3>
+              <p className="text-[15px] text-muted-ink mt-2 leading-[1.6]">{s.desc}</p>
             </motion.div>
           ))}
         </div>

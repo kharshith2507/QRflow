@@ -21,8 +21,8 @@ export function Logo({ size = 28 }: { size?: number }) {
       <rect x="19" y="19" width="3" height="3" rx="0.6" fill="white" />
       <defs>
         <linearGradient id="qrflow-g" x1="0" y1="0" x2="32" y2="32">
-          <stop stopColor="#2563EB" />
-          <stop offset="1" stopColor="#4F46E5" />
+          <stop stopColor="var(--brand)" />
+          <stop offset="1" stopColor="var(--accent-indigo)" />
         </linearGradient>
       </defs>
     </svg>
@@ -40,7 +40,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantCls: Record<Variant, string> = {
   primary:
-    "bg-brand text-white shadow-[0_1px_2px_rgba(15,23,42,0.08),0_1px_1px_rgba(0,122,255,0.15)] hover:bg-brand-hover hover:shadow-[var(--shadow-glow)]",
+    "bg-brand text-white shadow-[0_1px_2px_rgba(27,31,30,0.08),0_1px_1px_rgba(0,71,65,0.15)] hover:bg-brand-hover hover:shadow-[var(--shadow-glow)] active:bg-brand-active",
   secondary: "bg-surface border border-line text-ink hover:border-brand/50 hover:text-brand hover:shadow-[var(--shadow-card)]",
   ghost: "text-ink hover:bg-hover",
   danger: "bg-danger text-white hover:opacity-90",
@@ -57,7 +57,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     <button
       ref={ref}
       className={cn(
-        "inline-flex items-center justify-center gap-2 rounded-2xl font-semibold tracking-tight",
+        "inline-flex items-center justify-center gap-2 rounded-2xl font-display font-semibold tracking-[0.02em]",
         "transition-[transform,box-shadow,background,color,border-color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]",
         "hover:-translate-y-[1.5px] active:translate-y-0 active:scale-[0.98] focus-ring",
         variantCls[variant],
@@ -88,9 +88,9 @@ export function Chip({ label, icon, active, onClick }: ChipProps) {
       aria-selected={active}
       onClick={onClick}
       className={cn(
-        "text-[13px] font-medium px-3.5 py-1.5 rounded-full border transition-all duration-200 focus-ring",
+        "font-display text-[13px] font-medium tracking-[0.02em] px-3.5 py-1.5 rounded-full border transition-all duration-200 focus-ring",
         active
-          ? "bg-brand text-white border-brand shadow-[0_4px_12px_-4px_rgba(37,99,235,0.4)]"
+          ? "bg-brand text-white border-brand shadow-[0_4px_12px_-4px_rgba(0,71,65,0.4)]"
           : "bg-surface border-line text-muted-ink hover:border-brand/40 hover:text-ink",
       )}
     >
@@ -147,7 +147,7 @@ export function Accordion({ items }: { items: AccordionItemData[] }) {
               aria-expanded={open}
               aria-controls={`panel-${item.id}`}
               onClick={() => setOpenId(open ? null : item.id)}
-              className="w-full flex items-center justify-between px-6 py-5 text-left font-semibold text-ink focus-ring"
+              className="w-full flex items-center justify-between px-6 py-5 text-left font-display font-semibold tracking-[-0.03em] leading-[1.15] text-ink focus-ring"
             >
               <span className="pr-6">{item.question}</span>
               <motion.span
@@ -166,7 +166,7 @@ export function Accordion({ items }: { items: AccordionItemData[] }) {
             >
               <div
                 id={`panel-${item.id}`}
-                className="px-6 pb-5 text-[15px] text-muted-ink leading-relaxed"
+                className="px-6 pb-5 text-[15px] text-muted-ink leading-[1.6]"
               >
                 {item.answer}
               </div>

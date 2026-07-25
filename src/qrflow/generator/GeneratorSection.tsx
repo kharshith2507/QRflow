@@ -48,13 +48,13 @@ export function GeneratorSection() {
           transition={{ duration: 0.4 }}
           className="max-w-2xl mb-12"
         >
-          <span className="inline-block text-xs font-semibold uppercase tracking-wider text-brand mb-3">
+          <span className="inline-block font-display text-xs font-semibold uppercase tracking-wider text-brand mb-3">
             Generator
           </span>
-          <h2 className="font-display font-bold text-3xl md:text-[42px] tracking-[-0.02em] text-ink leading-[1.1]">
+          <h2 className="font-display font-bold text-3xl md:text-[40px] tracking-[-0.03em] text-ink leading-[1.15]">
             Design your code.
           </h2>
-          <p className="mt-3 text-[17px] text-muted-ink leading-relaxed">
+          <p className="mt-3 text-[17px] text-muted-ink leading-[1.6]">
             Pick a type, add content, and tweak the design. Everything updates in real time.
           </p>
         </motion.div>

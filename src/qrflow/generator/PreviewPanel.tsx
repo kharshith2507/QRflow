@@ -163,7 +163,7 @@ function Stat({
       <dt className="text-[10px] font-semibold uppercase tracking-wider text-subtle">{label}</dt>
       <dd
         className={cn(
-          "mt-1 text-[12px] font-semibold text-ink truncate rounded-full px-1.5 py-0.5 inline-block",
+          "mt-1 text-[12px] font-display font-semibold text-ink truncate rounded-full px-1.5 py-0.5 inline-block",
           toneClass,
         )}
       >

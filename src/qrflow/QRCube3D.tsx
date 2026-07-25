@@ -24,7 +24,7 @@ function GlassCube() {
       <mesh>
         <boxGeometry args={[1.6, 1.6, 1.6]} />
         <meshPhysicalMaterial
-          color="#007AFF"
+          color="#2E8B7D"
           transparent
           opacity={0.12}
           roughness={0.05}
@@ -38,12 +38,12 @@ function GlassCube() {
       {/* wireframe edges for definition */}
       <lineSegments>
         <edgesGeometry args={[new THREE.BoxGeometry(1.6, 1.6, 1.6)]} />
-        <lineBasicMaterial color="#0A84FF" transparent opacity={0.35} />
+        <lineBasicMaterial color="#00695C" transparent opacity={0.35} />
       </lineSegments>
       {/* inner floating QR-pixel core */}
       <mesh ref={inner} scale={0.55}>
         <boxGeometry args={[1, 1, 1]} />
-        <meshStandardMaterial color="#7C5CFC" roughness={0.3} metalness={0.4} />
+        <meshStandardMaterial color="#004741" roughness={0.3} metalness={0.4} />
       </mesh>
     </group>
   );
@@ -66,7 +66,7 @@ export function QRCube3D({ className }: { className?: string }) {
       >
         <ambientLight intensity={0.7} />
         <directionalLight position={[3, 4, 2]} intensity={1.1} />
-        <pointLight position={[-3, -2, -2]} intensity={0.4} color="#7C5CFC" />
+        <pointLight position={[-3, -2, -2]} intensity={0.4} color="#2E8B7D" />
         <Suspense fallback={null}>
           <GlassCube />
         </Suspense>

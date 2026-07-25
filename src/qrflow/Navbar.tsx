@@ -40,12 +40,12 @@ export function Navbar() {
             aria-label="QRFlow home"
           >
             <Logo />
-            <span className="font-display font-bold text-[17px] tracking-tight text-ink">
+            <span className="font-display font-bold text-[17px] tracking-[-0.03em] text-ink">
               QRFlow
             </span>
           </a>
 
-          <div className="hidden md:flex items-center gap-1 text-[13px] font-medium text-muted-ink">
+          <div className="hidden md:flex items-center gap-1 font-display text-[13px] font-medium tracking-[0.01em] text-muted-ink">
             {LINKS.map((l) => {
               const isActive = active === l.href.replace("#", "");
               return (
@@ -74,7 +74,7 @@ export function Navbar() {
             <ThemeToggle />
             <a
               href="#generator"
-              className="hidden sm:inline-flex items-center gap-1.5 bg-ink text-background text-[13px] font-semibold pl-4 pr-3 py-2 rounded-full hover:bg-brand transition-colors focus-ring"
+              className="hidden sm:inline-flex items-center gap-1.5 bg-ink text-background text-[13px] font-display font-semibold tracking-[0.02em] pl-4 pr-3 py-2 rounded-full hover:bg-brand transition-colors focus-ring"
             >
               Generate
               <ArrowRight className="w-3.5 h-3.5" strokeWidth={2} />
@@ -95,7 +95,7 @@ export function Navbar() {
         </div>
 
         {menuOpen && (
-          <div className="md:hidden px-2 pb-3 pt-1 flex flex-col gap-1 text-sm">
+          <div className="md:hidden px-2 pb-3 pt-1 flex flex-col gap-1 font-display text-sm tracking-[0.01em]">
             {LINKS.map((l) => (
               <a
                 key={l.href}

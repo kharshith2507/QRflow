@@ -50,10 +50,10 @@ export function FaqSection() {
           transition={{ duration: 0.4 }}
           className="text-center mb-14"
         >
-          <span className="inline-block text-xs font-semibold uppercase tracking-wider text-brand mb-3">
+          <span className="inline-block font-display text-xs font-semibold uppercase tracking-wider text-brand mb-3">
             FAQ
           </span>
-          <h2 className="font-display font-bold text-3xl md:text-[42px] tracking-[-0.02em] text-ink leading-[1.1]">
+          <h2 className="font-display font-bold text-3xl md:text-[40px] tracking-[-0.03em] text-ink leading-[1.15]">
             Frequently asked.
           </h2>
         </motion.div>
